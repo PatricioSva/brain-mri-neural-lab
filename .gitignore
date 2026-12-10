@@ -1,0 +1,29 @@
+# Ambiente virtual
+.venv/
+
+# Arquivos temporarios Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Datasets e imagens medicas
+data/
+
+# Configuracoes locais
+.vscode/
+.DS_Store
+
+# Checkpoint antigo de comparacao
+models/brain_mri_cnn_baseline.pt
+
+# Local backups
+app.py.bak
+models/brain_mri_cnn_backup.pt
+
+# Older validation reports
+results/validation_metrics.json
+results/validation_confusion_matrix.csv
+
+# Older validation reports
+results/validation_metrics.json
+results/validation_confusion_matrix.csv
