@@ -1,5 +1,7 @@
 # Brain MRI Neural Lab
 
+![Brain MRI Neural Lab interface and test metrics](docs/images/introduction.png)
+
 An educational PyTorch project that classifies brain MRI slices into three
 tumor categories: meningioma, glioma, and pituitary tumor. A Streamlit
 interface lets users explore examples and predictions.
