@@ -32,8 +32,9 @@ patients do not overlap between splits.
 ## Model and results
 
 A compact convolutional neural network uses grayscale 64 × 64 images.
-The current checkpoint achieved 73.87% accuracy and 73.41% macro F1 on
-the validation set.
+An earlier validation report recorded 73.87% accuracy and 73.41% macro F1.
+The relationship between that report and the current checkpoint has not been
+independently verified.
 
 An earlier test report records 73.62% accuracy and 71.74% macro F1.
 The report does not identify its checkpoint by hash, so its exact provenance
