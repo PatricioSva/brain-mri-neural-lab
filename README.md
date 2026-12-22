@@ -6,7 +6,7 @@ interface lets users explore examples and predictions.
 
 ## Public demonstration
 
-The public demo runs with `streamlit run public_app.py`. It uses three fixed research examples and does not accept uploads. The examples are from the validation split and are not an independent evaluation; see [image attribution](examples/ATTRIBUTION.md).
+[Open the interactive demo](https://patriciosva-brain-mri.streamlit.app/) · [Explore the source code](https://github.com/PatricioSva/brain-mri-neural-lab)\n\nThe public demo runs with `streamlit run public_app.py`. It uses three fixed research examples and does not accept uploads. The examples are from the validation split and are not an independent evaluation; see [image attribution](examples/ATTRIBUTION.md).
 
 ## Important limitations
 
