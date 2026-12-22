@@ -107,7 +107,7 @@ if METRICS_PATH.exists():
     with METRICS_PATH.open(encoding="utf-8") as file:
         metrics = json.load(file)
 
-    st.subheader("Test set performance")
+    st.subheader("Historical test report")
 
     col1, col2, col3 = st.columns(3)
 
@@ -127,8 +127,8 @@ if METRICS_PATH.exists():
     )
 
     st.caption(
-        "Evaluated on patients separate from those used "
-        "for training and validation."
+        "The report is not linked to the current checkpoint by a verified hash. "
+        "These historical results cannot be attributed to this checkpoint with certainty."
     )
 
 st.divider()

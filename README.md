@@ -1,10 +1,12 @@
 # Brain MRI Neural Lab
 
-![Brain MRI Neural Lab interface and test metrics](docs/images/introduction.png)
-
 An educational PyTorch project that classifies brain MRI slices into three
 tumor categories: meningioma, glioma, and pituitary tumor. A Streamlit
 interface lets users explore examples and predictions.
+
+## Public demonstration
+
+The public demo runs with `streamlit run public_app.py`. It uses three fixed research examples and does not accept uploads. The examples are from the validation split and are not an independent evaluation; see [image attribution](examples/ATTRIBUTION.md).
 
 ## Important limitations
 
@@ -72,8 +74,8 @@ display images for the local validation examples, run:
 
 The interface displays these images when available, while the model uses the
 64 × 64 processed images for predictions. Without the display images, the
-interface falls back to the processed images. The dataset and generated images
-are excluded from Git.
+interface falls back to the processed images. The full dataset and generated local images
+are excluded from Git. Three attributed examples are included for the public demo.
 
 ## Running the project
 
@@ -94,6 +96,10 @@ The training script sets the PyTorch seed to 42. Two runs on the same CPU
 environment produced identical printed logs. The current checkpoint also
 matched the weights in a previous local backup. Results may differ across
 environments, PyTorch versions, or hardware.
+
+## License
+
+Project code is available under the [MIT License](LICENSE). Research images in `examples/` are separately licensed CC BY 4.0; see [attribution](examples/ATTRIBUTION.md).
 
 ## Citation
 
